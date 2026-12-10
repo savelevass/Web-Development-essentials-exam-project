@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Svetlana Saveleva</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <!--linktab-->
+            </nav>
+            </header>
+            <main>
+
+                <section class="hero">
+                       <h1>Svetlana Saveleva: Oslo-based designer that works creatively</h1>
+                       <p>Portfolio web-site</p>
+                       <img 
+                       src="/Users/svetlanasaveleva/Desktop/Programmering og UX:UI/Web developement/Exam web dev/Web-Development-essentials-exam-project/Hero photo_1.jpg" 
+                       alt="Svetlana taking a photo in TATE London museum" 
+                       class="hero-image1">
+                       <img 
+                       src="/Users/svetlanasaveleva/Desktop/Programmering og UX:UI/Web developement/Exam web dev/Web-Development-essentials-exam-project/Hero_photo_2.jpg" 
+                       alt="Portrait photo of Svetlana" 
+                       class="hero-image2">
+                </section>
+
+                <section class="selected-projects">
+                    <h2>Selected Projects</h2>
+                    <div class="project1">
+                        <img src="/Users/svetlanasaveleva/Desktop/Programmering og UX:UI/Web developement/Exam web dev/Web-Development-essentials-exam-project/Project_1.jpg" alt="Project 1" class="project-image">
+                        <h4>Poster design for Oslo Swing Jazz Festival, 2026</h4>
+                        <p>
+                            Working on this project I wanted to reflect the swinging spirit of the event, its positive playful vibe, and the main idea behind the whole festival - it’s not only for a sitting audience, nor is it only for dancers, It’s for both, just like in the old days when people would come to a jazz club to enjoy the music, be sociable and dance.
+The project combines traditional techniques (stencil and ink) with digital tools.
+                         </p>
+                    </div>
+                    <div class="project2">
+                        <img src="/Users/svetlanasaveleva/Desktop/Programmering og UX:UI/Web developement/Exam web dev/Web-Development-essentials-exam-project/Project_2.jpg" alt="Project 2" class="project-image">
+                        <h4>Solo piano album cover, 2026</h4>
+                        <p>
+                            This album is a collection of original arrangements of old folk songs, mainly from British isles. The mane idea of the artist was to reflect on the strong connection between generations and the beauty and importance of human heritage. Following the mood of this project, I turned to traditional crafts of that time and area. My research brought me to the idea of working around the quilting for the art on the album cover. 
+The artwork was completed digitally, but in order to preserve the feeling of human tough, I used digital canvases and brushes imitating chalk on old paper.
+                         </p>
+                    </div>
+                </section>
+
+                <section class="about">
+                    <h2>About me</h2>
+                    <p class="about-text">
+                        Being born and growing up in Russia, I moved to Norway nearly four years ago. 
+I am a multidisciplinary visual artist and graphic designer. Working on my projects I often combine traditional techniques with digital tools.
+                    </p>
+                    <p class="education">
+                         Education
+                    </p>
+                    <ul>
+                        <li>2026, Det tverrfaglige kunstinstitutt, Visual arts</li>
+                        <li>2027, Oslo Nye Fagskole, Programming and UX/UI design</li>
+                    </ul>
+                </section>
+
+                <section class="contact">
+                    <h3>Contact me</h3>
+                    <p>
+                        Use the form to contact me. Feel free to ask any questions that interest you, I am open to any type of collaboration.
+                    </p>
+                    <p>
+                        email: contactme@email.com <br>
+                        phone number: 12345678
+                    </p>
+
+                    <form action="/submit" method="POST" class="contact-form">
+
+                         <fieldset class="form-group name-group">
+                             <legend class="section-label">Name (required)</legend>
+    
+                             <div class="name-row">
+                                 <div class="input-field">
+                                     <label for="first-name" class="sub-label">First name</label>
+                                     <input type="text" id="first-name" name="first_name" required>
+                                 </div>
+
+                                 <div class="input-field">
+                                     <label for="last-name" class="sub-label">Last name</label>
+                                     <input type="text" id="last-name" name="last_name" required>
+                                 </div>
+                             </div>
+
+                         </fieldset>
+
+                         <div class="form-group">
+                             <label for="email" class="section-label">Email (required)</label>
+                             <input type="email" id="email" name="email" required>
+                         </div>
+
+                         <div class="form-group"> 
+                             <label for="message" class="section-label">Your message</label>
+                             <textarea id="message" name="message" rows="1"></textarea>
+                         </div>
+
+                         <button type="submit" class="submit-btn">Submit</button>
+                     </form>
+
+                </section>
+            </main>
+    </body>
+</html>
