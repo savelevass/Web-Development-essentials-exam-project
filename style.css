@@ -249,3 +249,59 @@ h2 {
     max-width: 640px;
     background-color: #E1DDDB;
 }
+
+/*about me*/
+
+.about {
+    display:flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: flex-start;
+    column-gap: 30px;
+    height: 412.13px;
+    max-width: 847px;
+    padding: 30px 0;
+    margin-top: 70px;
+    margin-left: 100px;
+}
+
+.about-title {
+    order: 1;
+    height: 100%;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    white-space: nowrap;
+    text-align: center;
+    background-color: #E1DDDB;
+    display: flex;
+    align-items: center;
+}
+
+.about-photo {
+    order: 2;
+    width: 263px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 2px;
+    display: block;
+}
+
+.about-text {
+    order: 3;
+    max-width: 462px;
+    background-color: #E1DDDB;
+}
+
+.education {
+    order: 4;
+    max-width: 462px;
+    background-color: #E1DDDB;
+}
+
+.about ul {
+    order: 5;
+    max-width: 462px;
+    list-style-position: inside;
+    background-color: #E1DDDB;
+}
