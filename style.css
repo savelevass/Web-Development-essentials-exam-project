@@ -163,3 +163,89 @@ h1 {
     color: #964A1B;
 }
 
+/*my-projects-section*/
+
+.my-projects {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 0;
+    margin-top: 70px;
+}
+
+h2 {
+    text-align: center;
+    letter-spacing: 0.5em;
+    background-color: #E1DDDB;
+    padding: 20px;
+    margin: 0 0 0 50px;
+}
+
+/*project1*/
+
+.project1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 30px 30px 0 30px;
+}
+
+.project1 p {
+    order: 1;
+    max-width: 372px;
+    text-align: right;
+    background-color: #E1DDDB;
+}
+
+.project1 h4 {
+    order: 2;
+    writing-mode: vertical-rl;
+    white-space: nowrap;
+    background-color: #E1DDDB;
+}
+
+.project1-photo {
+    order: 3;
+    width: 252px;
+    height: auto;
+    border-radius: 2px;
+    display: block;
+    object-fit: cover;
+}
+
+/*project2*/
+
+.project2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 0px 30px 30px 30px;
+    max-width: 826px;
+    margin: 0 auto;
+}
+
+.project2-photo {
+    order: 1;
+    width: 349px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 2px;
+    display: block;
+    margin-right: 40px;
+}
+
+.project2 h4 {
+    order: 2;
+    background-color: #E1DDDB;
+}
+
+.project2 p {
+    order: 3;
+    flex-basis: 100%;
+    max-width: 640px;
+    background-color: #E1DDDB;
+}
