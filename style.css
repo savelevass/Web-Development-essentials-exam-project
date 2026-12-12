@@ -311,3 +311,26 @@ h2 {
     padding-left: 10px;
     margin-top: 0;
 }
+
+/*contact me*/
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    column-gap: 100px;
+    max-width: 1056.94px;
+    padding: 30px 0 60px;
+}
+
+.contact-image {
+    flex-basis: 100%;
+    width: 1056.94px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 2px;
+    display: block;
+    margin-bottom: 100px;
+}
+
