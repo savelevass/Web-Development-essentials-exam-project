@@ -25,6 +25,7 @@ body {
     background-size: 113px 35px;
     background-position: 0 0;
     background-repeat: repeat;
+    margin: 0;
 }
 
 /*typography*/
@@ -91,6 +92,7 @@ h4 {
     column-gap: 30px;
     height: 777.33px;
     padding: 30px 0;
+    margin-top: 70px;
 }
 
 h1 {
@@ -131,5 +133,33 @@ h1 {
     background-color: #E1DDDB;
     margin: 0 0 60px 0;
     padding: 6px 10px;
+}
+
+/*navigation*/
+
+.navigation {
+    margin: 0 50px;
+    padding: 20px 50px;
+    background-color: #E1DDDB;
+    border-bottom: 1px solid rgb(150 74 27 / 50%);
+}
+
+.navigation ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navigation a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #5B544A;
+}
+
+.navigation a:hover {
+    color: #964A1B;
 }
 
