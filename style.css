@@ -1,3 +1,5 @@
+/*body background colour and pattern*/
+
 body {
     background-color: #E1DDDB;
     background-image:
@@ -18,5 +20,44 @@ body {
     background-size: 113px 35px;
     background-position: 0 0;
     background-repeat: repeat;
+}
+
+/*typography*/
+
+body {
+    font-family: nunito, sans-serif;
+    font-size: 16px;
+    color: #5B544A;
+}
+
+h1 {
+    font-family: bebas neue, sans-serif;
+    font-size: 80px;
+    color: #964A1B;
+}
+
+h2 {
+    font-family: bebas neue, sans-serif;
+    font-size: 35px;
+    letter-spacing: 0.5em;
+}
+
+.about-title {
+    font-family: bebas neue, sans-serif;
+    font-size: 50px;
+    letter-spacing: 0.5em;
+    color: #964A1B;
+}
+
+h3 {
+    font-family: bebas neue, sans-serif;
+    font-size: 30px;
+    letter-spacing: 0.5em;
+    color: #964A1B;
+}
+
+h4 {
+    font-family: bebas neue, sans-serif;
+    font-size: 18px;
 }
 
