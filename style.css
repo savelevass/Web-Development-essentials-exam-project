@@ -1,6 +1,10 @@
 /*body background colour and pattern*/
 * { box-sizing: border-box; }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     background-color: #E1DDDB;
     background-image:
@@ -128,3 +132,4 @@ h1 {
     margin: 0 0 60px 0;
     padding: 6px 10px;
 }
+
