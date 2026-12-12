@@ -322,11 +322,12 @@ h2 {
     column-gap: 100px;
     max-width: 1056.94px;
     padding: 30px 0 60px;
+    margin: 0 auto;
 }
 
 .contact-image {
     flex-basis: 100%;
-    width: 1056.94px;
+    width: 100%;
     height: auto;
     object-fit: cover;
     border-radius: 2px;
@@ -334,3 +335,111 @@ h2 {
     margin-bottom: 100px;
 }
 
+h3 {
+    flex-basis: 100%;
+    text-align: center;
+    margin-bottom: 100px;
+    background-color: #E1DDDB;
+}
+
+.contact-details {
+    flex: 1;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 67px;
+    padding: 10px;
+}
+
+.contact-me-text, .contact-info {
+    background-color: #E1DDDB;
+}
+
+.contact-form {
+    flex: 1.35;
+    max-width: 596px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.name-group {
+    border: none;
+    padding: 0;
+    margin: 0;
+    gap: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.section-label {
+    display: block;
+    font-weight: 700;
+    background-color: #E1DDDB;
+    width: fit-content;
+}
+
+.name-row {
+    display: flex;
+    gap: 30px;
+}
+
+.input-field {
+    flex: 1;
+}
+
+.sub-label {
+    display: block;
+    background-color: #E1DDDB;
+    width: fit-content;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  background-color:#E1DDDB;
+  border: none;
+  border-bottom: 1px solid #5B544A;
+  padding: 6px 0;
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  outline: none;
+  resize: none;
+  line-height: 1.5;
+  overflow: hidden;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-bottom: 1.5px solid #964A1B;
+}
+
+.submit-btn {
+    width: 100%;
+    background-color: #E1DDDB;
+    border: 1px solid #5B544A;
+    padding: 10px;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: 700;
+    color: inherit;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: #964A1B;
+    border-color: #964A1B;
+    color: #E1DDDB;
+}
+
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px #E1DDDB inset;
+  -webkit-text-fill-color: inherit;
+}
