@@ -105,6 +105,7 @@ h1 {
     height: 553px;
     object-fit: cover;
     display: block;
+    border-radius: 2px;
 }
 
 .hero-image2 {
@@ -115,6 +116,9 @@ h1 {
     display: block;
     margin-top: auto;
     margin-bottom: 140px;
+    border-radius: 2px;
+    margin: 0 0 85px 0;
+    padding: 6px 10px;
 }
 
 .hero-text {
