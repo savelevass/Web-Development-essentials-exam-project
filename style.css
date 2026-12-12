@@ -1,0 +1,22 @@
+body {
+    background-color: #E1DDDB;
+    background-image:
+    linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 5px,
+        #E1DDDB 5px,
+        #E1DDDB 35px
+    ),
+    linear-gradient(
+        to right, 
+        rgb(150 74 27 / 50%) 0px,
+        rgb(150 74 27 / 50%) 1px,
+        transparent 1px,
+        transparent 113px
+    );
+    background-size: 113px 35px;
+    background-position: 0 0;
+    background-repeat: repeat;
+}
+
