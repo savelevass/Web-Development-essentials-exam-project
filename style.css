@@ -81,6 +81,10 @@ h4 {
     font-size: 18px;
 }
 
+.contact-me-text {
+    font-weight: 700;
+}
+
 /*hero-section*/
 
 .hero {
@@ -367,7 +371,6 @@ h3 {
     border: none;
     padding: 0;
     margin: 0;
-    gap: 30px;
     display: flex;
     flex-direction: column;
 }
@@ -375,7 +378,6 @@ h3 {
 .form-group {
     display: flex;
     flex-direction: column;
-    gap: 30px;
 }
 
 .section-label {
@@ -383,6 +385,11 @@ h3 {
     font-weight: 700;
     background-color: #E1DDDB;
     width: fit-content;
+}
+
+.name-label {
+    padding: 0;
+    margin-bottom: 30px;
 }
 
 .name-row {
