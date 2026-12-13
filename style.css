@@ -38,6 +38,14 @@ body {
     font-display: swap;
 }
 
+@font-face {
+  font-family: 'Nunito';
+  src: url('Nunito/Nunito-VariableFont_wght.ttf') format('truetype');
+  font-weight: 200 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
 body {
     font-family: nunito, sans-serif;
     font-size: 16px;
@@ -551,3 +559,139 @@ footer {
 
 /*mobile style max-width 600px*/
 
+@media (max-width: 600px) {
+
+/*typography*/
+
+h1 {
+    font-size: 30px;
+}
+
+.hero-text {
+    font-size: 25px;
+}
+
+h2 {
+    font-size: 22px;
+    letter-spacing: 0.3em;
+}
+
+.about-title {
+    font-size: 25px;
+    letter-spacing: 0.9em;
+}
+
+h3 {
+    font-size: 25px;
+    letter-spacing: 0.3em;
+}
+
+/*navigation*/
+
+
+
+/*hero section*/
+
+.hero {
+    height: 384px;
+    column-gap: 20px;
+    padding: 0 16px;
+    margin-top: 40px auto 0;
+    max-width: 100%;
+    align-content: center;
+}
+
+h1 {
+    height:auto;
+}
+
+.hero-image1 {
+    order: 2;
+    width: 156.5px;
+    height: 208.53px;
+}
+
+.hero-text {
+    order: 3;
+    padding: 0;
+    margin: 0;
+}
+
+.hero-image2 {
+    order: 4;
+    width: 71.22px;
+    height: 71.22px;
+    margin: 0;
+    align-self: flex-end;
+}
+
+/*selected projects*/
+
+.my-projects {
+    padding: 50px 30px 0 16px;
+    margin-top: 40px;
+    gap: 30px;
+}
+
+h2 {
+    padding: 10px 12px 10px 0.5em;
+}
+
+.project1, .project2 {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.project1 {
+    justify-content: flex-start;
+}
+
+.project2 {
+    justify-content: flex-end;
+}
+
+.project1-photo {
+    order: 1;
+    width: 189px;
+    height: 267px;
+    margin-right: 0;
+}
+
+.project1 h4 {
+    order: 2;
+    writing-mode: vertical-rl;
+    white-space: nowrap;
+}
+
+.project1 p {
+    order: 3;
+    flex-basis: 100%;
+    text-align: left;
+    max-width: 100%;
+}
+
+.project2-photo {
+    width: 250.5px;
+    height: 250.5px;
+    order: 2;
+    margin-right: 0;
+}
+
+.project2 h4 {
+    order: 1;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    white-space: nowrap;
+}
+
+.project2 p {
+    order: 3;
+    flex-basis: 100%;
+    text-align: right;
+    max-width: 100%;
+}
+
+}
