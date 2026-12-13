@@ -326,7 +326,7 @@ h2 {
     column-gap: 100px;
     max-width: 1056.94px;
     padding: 30px 0 60px;
-    margin: 0 auto;
+    margin: 70px auto 0;
 }
 
 .contact-image {
@@ -432,6 +432,7 @@ h3 {
     width: 100%;
     background-color: #E1DDDB;
     border: 1px solid #5B544A;
+    border-radius: 2px;
     padding: 10px;
     font-family: inherit;
     font-size: inherit;
@@ -449,4 +450,20 @@ h3 {
 input:-webkit-autofill {
   -webkit-box-shadow: 0 0 0 1000px #E1DDDB inset;
   -webkit-text-fill-color: inherit;
+}
+
+/*footer*/
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #E1DDDB;
+    border-top: 1px solid rgb(150 74 27 / 50%);
+    margin: 70px 50px 0 50px;
+    padding: 20px 50px;
+}
+
+footer p {
+  margin: 0;
 }
