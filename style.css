@@ -468,3 +468,86 @@ footer {
 footer p {
   margin: 0;
 }
+
+
+
+/*tablet style max-width 1024px*/
+
+
+
+/* Typography */
+
+@media (max-width: 1024px) {
+    
+h1 {
+    font-size: 50px;
+    }
+
+.hero-text {
+font-size: 40px;
+}
+
+/* Navigation */
+    
+.navigation {
+    margin: 0 30px;
+}
+
+/*hero section*/
+
+.hero {
+    height: 563.48px;
+    padding: 10px 40px;
+    margin-top: 50px;
+    column-gap: 10px;
+}
+
+.hero-image1 {
+    width: 313px;
+    height: 418px;
+}
+
+.hero-image2 {
+    width: 142.45;
+    margin-bottom: 140px;
+}
+
+/*about me*/
+
+.about {
+    max-width: 713.01;
+    padding: 10px 40px;
+    margin-top: 50px;
+}
+
+.about-photo {
+    width: 263px;
+}
+
+.about-text, .education, .about ul {
+    max-width: 328px;
+}
+
+/*contact me*/
+
+.contact {
+    max-width: 748.55px;
+    margin-top: 50px;
+    padding: 0 40px;
+    column-gap: 50px;
+}
+
+.contact-image, h3 {
+    margin-bottom: 50px;
+}
+
+footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+}
+
+/*mobile style max-width 600px*/
+
