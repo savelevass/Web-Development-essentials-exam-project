@@ -386,11 +386,7 @@ h3 {
 .contact-form input,
 .contact-form textarea {
   width: 100%;
-  background-color: #F2EFED;
-  background-image: url("ricepaper.png");
-  background-size: 100px 100px;
-  background-repeat: repeat;
-  background-attachment: fixed;
+  background-color: transparent;
   border: none;
   border-bottom: 1px solid #5B544A;
   padding: 6px 0;
@@ -410,7 +406,7 @@ h3 {
 
 .submit-btn {
     width: 100%;
-    background-color: #F2EFED;
+    background-color: transparent;
     background-attachment: fixed;
     border: 1px solid #5B544A;
     border-radius: 2px;
@@ -425,12 +421,24 @@ h3 {
 .submit-btn:hover {
     background-color: #964A1B;
     border-color: #964A1B;
-    color: #E1DDDB;
+    color: #F2EFED;
 }
 
-input:-webkit-autofill {
-  -webkit-box-shadow: 0 0 0 1000px #E1DDDB inset;
-  -webkit-text-fill-color: inherit;
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #F2EFED inset;
+  -webkit-text-fill-color: #5B544A;
+}
+
+.form-status {
+  font-weight: 700;
+  color: #964A1B;
+  margin: 0;
+}
+
+.form-status:empty {
+  display: none;
 }
 
 /*footer*/
@@ -487,14 +495,14 @@ font-size: 40px;
 }
 
 .hero-image2 {
-    width: 142.45;
+    width: 142.45px;
     margin-bottom: 140px;
 }
 
 /*about me*/
 
 .about {
-    max-width: 713.01;
+    max-width: 713.01px;
     padding: 10px 40px;
     margin-top: 50px;
 }
