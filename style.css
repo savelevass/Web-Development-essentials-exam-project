@@ -6,26 +6,12 @@ html {
 }
 
 body {
-    background-color: #E1DDDB;
-    background-image:
-    linear-gradient(
-        to bottom,
-        transparent 0px,
-        transparent 5px,
-        #E1DDDB 5px,
-        #E1DDDB 35px
-    ),
-    linear-gradient(
-        to right, 
-        rgb(150 74 27 / 50%) 0px,
-        rgb(150 74 27 / 50%) 1px,
-        transparent 1px,
-        transparent 113px
-    );
-    background-size: 113px 35px;
-    background-position: 0 0;
-    background-repeat: repeat;
+    background-color: #F2EFED;
     margin: 0;
+    background-image: url("ricepaper.png");
+    background-size: 100px 100px;
+    background-repeat: repeat;
+    background-attachment: fixed;
 }
 
 /*typography*/
@@ -113,7 +99,6 @@ h1 {
     writing-mode: vertical-rl;
     transform: rotate(180deg);
     text-align: center;
-    background-color: #E1DDDB;
     margin: 0;
     line-height: 1;
     white-space: nowrap;
@@ -142,7 +127,6 @@ h1 {
 
 .hero-text {
     order: 4;
-    background-color: #E1DDDB;
     margin: 0 0 60px 0;
     padding: 6px 10px;
 }
@@ -152,7 +136,6 @@ h1 {
 .navigation {
     margin: 0 50px;
     padding: 20px 50px;
-    background-color: #E1DDDB;
     border-bottom: 1px solid rgb(150 74 27 / 50%);
 }
 
@@ -189,7 +172,6 @@ h1 {
 h2 {
     text-align: center;
     letter-spacing: 0.5em;
-    background-color: #E1DDDB;
     padding: 20px;
     margin: 0 0 0 50px;
 }
@@ -208,14 +190,12 @@ h2 {
     order: 1;
     max-width: 372px;
     text-align: right;
-    background-color: #E1DDDB;
 }
 
 .project1 h4 {
     order: 2;
     writing-mode: vertical-rl;
     white-space: nowrap;
-    background-color: #E1DDDB;
 }
 
 .project1-photo {
@@ -252,14 +232,12 @@ h2 {
 
 .project2 h4 {
     order: 2;
-    background-color: #E1DDDB;
 }
 
 .project2 p {
     order: 3;
     flex-basis: 100%;
     max-width: 640px;
-    background-color: #E1DDDB;
 }
 
 /*about me*/
@@ -286,7 +264,6 @@ h2 {
     justify-content: center;
     white-space: nowrap;
     text-align: center;
-    background-color: #E1DDDB;
     display: flex;
     align-items: center;
     padding: 0.5em 0 0 0;
@@ -305,14 +282,12 @@ h2 {
 .about-text {
     order: 3;
     max-width: 462px;
-    background-color: #E1DDDB;
     margin-bottom: 36px;
 }
 
 .education {
     order: 4;
     max-width: 462px;
-    background-color: #E1DDDB;
     margin-bottom: 0;
 }
 
@@ -320,7 +295,6 @@ h2 {
     order: 5;
     max-width: 462px;
     list-style-position: inside;
-    background-color: #E1DDDB;
     padding-left: 10px;
     margin-top: 0;
 }
@@ -352,7 +326,6 @@ h3 {
     flex-basis: 100%;
     text-align: center;
     margin-bottom: 100px;
-    background-color: #E1DDDB;
 }
 
 .contact-details {
@@ -362,10 +335,6 @@ h3 {
     flex-direction: column;
     gap: 67px;
     padding: 10px;
-}
-
-.contact-me-text, .contact-info {
-    background-color: #E1DDDB;
 }
 
 .contact-form {
@@ -392,7 +361,6 @@ h3 {
 .section-label {
     display: block;
     font-weight: 700;
-    background-color: #E1DDDB;
     width: fit-content;
 }
 
@@ -412,14 +380,17 @@ h3 {
 
 .sub-label {
     display: block;
-    background-color: #E1DDDB;
     width: fit-content;
 }
 
 .contact-form input,
 .contact-form textarea {
   width: 100%;
-  background-color:#E1DDDB;
+  background-color: #F2EFED;
+  background-image: url("ricepaper.png");
+  background-size: 100px 100px;
+  background-repeat: repeat;
+  background-attachment: fixed;
   border: none;
   border-bottom: 1px solid #5B544A;
   padding: 6px 0;
@@ -439,7 +410,8 @@ h3 {
 
 .submit-btn {
     width: 100%;
-    background-color: #E1DDDB;
+    background-color: #F2EFED;
+    background-attachment: fixed;
     border: 1px solid #5B544A;
     border-radius: 2px;
     padding: 10px;
@@ -467,7 +439,6 @@ footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #E1DDDB;
     border-top: 1px solid rgb(150 74 27 / 50%);
     margin: 70px 50px 0 50px;
     padding: 20px 50px;
