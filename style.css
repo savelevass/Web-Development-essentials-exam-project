@@ -1,8 +1,27 @@
 /*body background colour and pattern*/
+
+
 * { box-sizing: border-box; }
 
 html {
     scroll-behavior: smooth;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 20px;
+    background-color: #964A1B;
+    color: #F2EFED;
+    padding: 10px 16px;
+    border-radius: 2px;
+    font-weight: 700;
+    text-decoration: none;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    top: 20px;
 }
 
 body {
@@ -12,6 +31,9 @@ body {
     background-size: 100px 100px;
     background-repeat: repeat;
     background-attachment: fixed;
+    font-family: nunito, sans-serif;
+    font-size: 16px;
+    color: #5B544A;
 }
 
 /*typography*/
@@ -30,12 +52,6 @@ body {
   font-weight: 200 1000;
   font-style: normal;
   font-display: swap;
-}
-
-body {
-    font-family: nunito, sans-serif;
-    font-size: 16px;
-    color: #5B544A;
 }
 
 h1 {
@@ -397,29 +413,36 @@ h1 {
 
 .contact-form input,
 .contact-form textarea {
-  width: 100%;
-  background-color: transparent;
-  border: none;
-  border-bottom: 1px solid #5B544A;
-  padding: 6px 0;
-  font-family: inherit;
-  font-size: inherit;
-  color: inherit;
-  outline: none;
-  resize: none;
-  line-height: 1.5;
-  overflow: hidden;
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #5B544A;
+    padding: 6px 0;
+    font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+    outline: none;
+    resize: none;
+    line-height: 1.5;
+    overflow: hidden;
 }
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-  border-bottom: 1.5px solid #964A1B;
+    border-bottom: 1.5px solid #964A1B;
+}
+
+.navigation a:focus-visible,
+.submit-btn:focus-visible,
+.contact-form input:focus-visible,
+.contact-form textarea:focus-visible {
+    outline: 1px solid #964A1B;
+    outline-offset: 0px;
 }
 
 .submit-btn {
     width: 100%;
     background-color: transparent;
-    background-attachment: fixed;
     border: 1px solid #5B544A;
     border-radius: 2px;
     padding: 10px;

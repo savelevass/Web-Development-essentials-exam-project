@@ -7,8 +7,9 @@
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
+        <a href="#main-content" class="skip-link">Skip to main content</a>
         <header>
-            <nav class="navigation">
+            <nav class="navigation" aria-label="Main navigation">
                 <ul>
                     <li><a href="#my-projects">My Projects</a></li>
                     <li><a href="#about">About me</a></li>
@@ -16,10 +17,10 @@
                 </ul>
             </nav>
             </header>
-            <main>
+            <main id="main-content">
 
-                <section class="hero">
-                       <h1>Svetlana Saveleva<br>Oslo-based designer that<br>works creatively</h1>
+                <section class="hero" aria-labelledby="hero-heading">
+                       <h1 id="hero-heading">Svetlana Saveleva<br>Oslo-based designer that<br>works creatively</h1>
                        <p class="hero-text">Portfolio web-site</p>
                        <img 
                        src="Hero_photo_1.jpg" 
@@ -31,8 +32,8 @@
                        class="hero-image2">
                 </section>
 
-                <section class="my-projects" id="my-projects">
-                    <h2 class="selected-projects">Selected Projects</h2>
+                <section class="my-projects" id="my-projects" aria-labelledby="projects-heading">
+                    <h2 id="projects-heading" class="selected-projects">Selected Projects</h2>
 
                     <div class="project1">
                         <img src="Project1_photo.jpg" 
@@ -60,11 +61,11 @@ The artwork was completed digitally, but in order to preserve the feeling of hum
                         </div>
 
                     </div>
-                    
+
                 </section>
 
-                <section class="about" id="about">
-                    <h2 class="about-title">About me</h2>
+                <section class="about" id="about" aria-labelledby="about-heading">
+                    <h2 id="about-heading" class="about-title">About me</h2>
                     <img src="About_me_photo.jpg" 
                     alt="photo of Svetlana painting a big artwork" 
                     class="about-photo">
@@ -81,12 +82,12 @@ I am a multidisciplinary visual artist and graphic designer. Working on my proje
                     </ul>
                 </section>
 
-                <section class="contact" id="contact">
+                <section class="contact" id="contact" aria-labelledby="contact-heading">
                     <img src="Contact_form_photo.png" 
                     alt="black and white photo of Svetlana's drawings"
                     class="contact-image">
 
-                    <h2 class="contact-me">Contact me</h2>
+                    <h2 id="contact-heading" class="contact-me">Contact me</h2>
 
                     <div class="contact-details">
                          <p class="contact-me-text">
@@ -98,7 +99,7 @@ I am a multidisciplinary visual artist and graphic designer. Working on my proje
                          </p>
                     </div>
 
-                    <form action="/submit" method="POST" id="contact-form" class="contact-form">
+                    <form action="/submit" method="POST" id="contact-form" class="contact-form" novalidate>
 
                          <fieldset class="form-group name-group">
                              <legend class="section-label name-label">Name (required)</legend>
@@ -106,12 +107,12 @@ I am a multidisciplinary visual artist and graphic designer. Working on my proje
                              <div class="name-row">
                                  <div class="input-field">
                                      <label for="first-name" class="sub-label">First name</label>
-                                     <input type="text" id="first-name" name="first_name" required>
+                                     <input type="text" id="first-name" name="first_name" autocomplete="given-name" required aria-required="true">
                                  </div>
 
                                  <div class="input-field">
                                      <label for="last-name" class="sub-label">Last name</label>
-                                     <input type="text" id="last-name" name="last_name" required>
+                                     <input type="text" id="last-name" name="last_name" autocomplete="family-name" required aria-required="true">
                                  </div>
                              </div>
 
@@ -119,7 +120,7 @@ I am a multidisciplinary visual artist and graphic designer. Working on my proje
 
                          <div class="form-group">
                              <label for="email" class="section-label">Email (required)</label>
-                             <input type="email" id="email" name="email" required>
+                             <input type="email" id="email" name="email" autocomplete="email" required aria-required="true">
                          </div>
 
                          <div class="form-group"> 
