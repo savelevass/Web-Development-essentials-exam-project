@@ -50,7 +50,7 @@ h1 {
     color: #964A1B;
 }
 
-h2 {
+.selected-projects {
     font-family: bebas neue, sans-serif;
     font-size: 35px;
     letter-spacing: 0.5em;
@@ -63,16 +63,17 @@ h2 {
     color: #964A1B;
 }
 
-h3 {
+.contact-me {
     font-family: bebas neue, sans-serif;
     font-size: 30px;
     letter-spacing: 0.5em;
     color: #964A1B;
 }
 
-h4 {
+h3 {
     font-family: bebas neue, sans-serif;
     font-size: 18px;
+    letter-spacing: 0.05em;
 }
 
 .contact-me-text {
@@ -163,17 +164,20 @@ h1 {
 .my-projects {
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center;
-    padding: 30px 0;
-    margin-top: 70px;
+    gap: 100px;
+    max-width: 1056.94px;
+    padding: 30px 0 100px 0;
+    margin: 70px auto 0;
+    border-bottom: 1px solid rgb(150 74 27 / 50%);
 }
 
-h2 {
-    text-align: center;
-    letter-spacing: 0.5em;
-    padding: 20px;
-    margin: 0 0 0 50px;
+.selected-projects {
+    align-self: flex-start;
+    text-align: left;
+    padding: 20px 20px 20px 0;
+    margin: 0;
+    border-bottom: 1px solid rgb(150 74 27 / 50%);
 }
 
 /*project1*/
@@ -181,25 +185,30 @@ h2 {
 .project1 {
     display: flex;
     justify-content: center;
-    align-items: center;
-    gap: 60px;
-    padding: 30px 30px 0 30px;
+    align-items: flex-start;
+    gap: 50px;
 }
 
-.project1 p {
+.project1 .project-text {
     order: 1;
-    max-width: 372px;
+    display: flex;
+    flex-direction: column;
+    gap: 135px;
+    max-width: 462px;
     text-align: right;
 }
 
-.project1 h4 {
-    order: 2;
-    writing-mode: vertical-rl;
-    white-space: nowrap;
+.project1 h3 {
+    padding: 10px 0;
+    margin: 0;
+}
+
+.project1 p {
+    margin: 0;
 }
 
 .project1-photo {
-    order: 3;
+    order: 2;
     width: 252px;
     height: auto;
     border-radius: 2px;
@@ -211,13 +220,9 @@ h2 {
 
 .project2 {
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
-    align-items: center;
-    gap: 60px;
-    padding: 0px 30px 30px 30px;
-    max-width: 826px;
-    margin: 0 auto;
+    align-items: flex-start;
+    gap: 50px;
 }
 
 .project2-photo {
@@ -227,17 +232,24 @@ h2 {
     object-fit: cover;
     border-radius: 2px;
     display: block;
-    margin-right: 40px;
 }
 
-.project2 h4 {
+.project2 .project-text {
     order: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 86px;
+    max-width: 462px;
+    text-align: left;
+}
+
+.project2 h3 {
+    padding: 10px 0;
+    margin: 0;
 }
 
 .project2 p {
-    order: 3;
-    flex-basis: 100%;
-    max-width: 640px;
+    margin: 0;
 }
 
 /*about me*/
@@ -322,7 +334,7 @@ h2 {
     margin-bottom: 100px;
 }
 
-h3 {
+.contact-me {
     flex-basis: 100%;
     text-align: center;
     margin-bottom: 100px;
@@ -499,6 +511,26 @@ font-size: 40px;
     margin-bottom: 140px;
 }
 
+/*selected projects*/
+
+.my-projects {
+    max-width: 713.01px;
+    padding: 10px 40px 100px 40px;
+    margin-top: 50px;
+}
+
+.project1 .project-text {
+    max-width: 330px;
+}
+
+.project2-photo {
+    width: 270px;
+}
+
+.project2 .project-text {
+    max-width: 310px;
+}
+
 /*about me*/
 
 .about {
@@ -524,7 +556,7 @@ font-size: 40px;
     column-gap: 50px;
 }
 
-.contact-image, h3 {
+.contact-image, .contact-me {
     margin-bottom: 50px;
 }
 
@@ -550,7 +582,7 @@ h1 {
     font-size: 25px;
 }
 
-h2 {
+.selected-projects {
     font-size: 22px;
     letter-spacing: 0.3em;
 }
@@ -560,7 +592,7 @@ h2 {
     letter-spacing: 0.9em;
 }
 
-h3 {
+.contact-me {
     font-size: 25px;
     letter-spacing: 0.3em;
 }
@@ -616,68 +648,70 @@ h1 {
 /*selected projects*/
 
 .my-projects {
-    padding: 50px 16px 0 16px;
+    padding: 0 30px 50px 30px;
     margin-top: 40px;
-    gap: 30px;
+    gap: 50px;
 }
 
-h2 {
-    padding: 10px 0 10px 0.3em;
+.selected-projects {
+    align-self: flex-end;
+    text-align: right;
+    padding: 10px 0;
 }
 
 .project1, .project2 {
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 20px;
-    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    padding: 0;
+    width: 100%;
 }
 
 .project1 {
-    justify-content: flex-start;
+    align-items: flex-start;
 }
 
 .project2 {
-    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.project1 .project-text,
+.project2 .project-text {
+    display: contents;
 }
 
 .project1-photo {
     order: 1;
     width: 189px;
     height: 267px;
-    margin-right: 0;
 }
 
-.project1 h4 {
+.project1 h3 {
     order: 2;
-    writing-mode: vertical-rl;
-    white-space: nowrap;
+    padding: 0;
+    text-align: left;
 }
 
 .project1 p {
     order: 3;
-    flex-basis: 100%;
     text-align: left;
     max-width: 100%;
 }
 
 .project2-photo {
+    order: 1;
     width: 250.5px;
     height: 250.5px;
-    order: 2;
-    margin-right: 0;
 }
 
-.project2 h4 {
-    order: 1;
-    writing-mode: vertical-rl;
-    transform: rotate(180deg);
-    white-space: nowrap;
+.project2 h3 {
+    order: 2;
+    padding: 0;
+    text-align: right;
 }
 
 .project2 p {
     order: 3;
-    flex-basis: 100%;
     text-align: right;
     max-width: 100%;
 }
@@ -746,7 +780,7 @@ h2 {
 }
 
 
-h3 {
+.contact-me {
     order: 2;
     text-align: center;
     padding: 8px 0 8px 0.3em;
